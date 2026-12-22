@@ -6,5 +6,5 @@ resources:
   - service.yaml
 images:
   - name: supermario-gitops
-    newName: docker.io/your-dockerhub-username/supermario-gitops
-    newTag: latest
+    newName: docker.io/sadiahanif/supermario-gitops
+    newTag: 4f6615236373498e857c67ba7ab9cf04ca4de87b
