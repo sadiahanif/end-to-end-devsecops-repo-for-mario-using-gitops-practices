@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: supermario
+  labels:
+    app.kubernetes.io/name: supermario
+spec:
+  type: LoadBalancer
+  selector:
+    app.kubernetes.io/name: supermario
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP
